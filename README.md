@@ -1,0 +1,27 @@
+# Customer Churn Prediction (Classification Task)
+
+A Data Mining classification project aimed at predicting bank customer attrition (`Attrition_Flag`) using the **Bank Churners** dataset (10,127 records, 23 features).
+
+## Repository Structure
+
+```text
+classification-customer-churn/
+│
+├── data/
+│   ├── raw/
+│   │   └── BankChurners.csv                  # Original raw dataset
+│   └── processed/                            # Preprocessed train/test splits (Member 2)
+│
+├── notebooks/
+│   ├── 01_eda_data_understanding.ipynb       # Member 1: EDA & Data Understanding
+│   ├── 02_data_preprocessing.ipynb           # Member 2: Cleaning, Encoding & Splitting
+│   └── 03_modeling_evaluation.ipynb          # Member 3: Model Training & Evaluation
+│
+├── visuals/
+│   └── eda/                                  # Exported EDA visualizations
+│
+├── reports/
+│   └── 01_EDA_Insights_Summary.md            # Detailed EDA findings & handoff notes
+│
+├── requirements.txt                          # Python dependencies
+└── README.md
