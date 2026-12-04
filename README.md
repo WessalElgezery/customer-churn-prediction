@@ -10,7 +10,7 @@ classification-customer-churn/
 ├── data/
 │   ├── raw/
 │   │   └── BankChurners.csv                  # Original raw dataset
-│   └── processed/                            # Preprocessed train/test splits (Member 2)
+│   └── processed/ 8 .csv files + features_names.txt                            # Preprocessed train/test splits (Member 2)
 │
 ├── notebooks/
 │   ├── 01_eda_data_understanding.ipynb       # Member 1: EDA & Data Understanding
@@ -18,10 +18,12 @@ classification-customer-churn/
 │   └── 03_modeling_evaluation.ipynb          # Member 3: Model Training & Evaluation
 │
 ├── visuals/
-│   └── eda/                                  # Exported EDA visualizations
+    ├── eda/                                 # Exported EDA visualizations
+│   └── preprocessing/                       # some visuals for understanding the data better                          
 │
 ├── reports/
-│   └── 01_EDA_Insights_Summary.md            # Detailed EDA findings & handoff notes
+│   ├── 01_EDA_Insights_Summary.md            # Detailed EDA findings & handoff notes
+│   └── 02_Preprocessing_Summary.md           # All of the preprocessing details and steps 
 │
 ├── requirements.txt                          # Python dependencies
 └── README.md
