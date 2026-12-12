@@ -16,13 +16,14 @@ classification-customer-churn/
 │   
 |
 ├── notebooks/
+|   ├── outputs/
+|   |     ├── models/ 
+|   |     └── results/
+|   |
 │   ├── 01_eda_data_understanding.ipynb       # Member 1: EDA & Data Understanding
 │   ├── 02_data_preprocessing.ipynb           # Member 2: Cleaning, Encoding & Splitting
 │   └── 03_modeling_evaluation.ipynb          # Member 3: Model Training & Evaluation
 │
-├── outputs/
-|    ├── models/                                 
-│    └── results/
 |
 ├── visuals/
 |    ├── eda/
