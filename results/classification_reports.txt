@@ -1,0 +1,31 @@
+===== Logistic Regression =====
+                   precision    recall  f1-score   support
+
+Existing Customer     0.9533    0.8760    0.9130      1701
+Attrited Customer     0.5443    0.7754    0.6396       325
+
+         accuracy                         0.8598      2026
+        macro avg     0.7488    0.8257    0.7763      2026
+     weighted avg     0.8877    0.8598    0.8691      2026
+
+
+===== Decision Tree =====
+                   precision    recall  f1-score   support
+
+Existing Customer     0.9596    0.9506    0.9551      1701
+Attrited Customer     0.7537    0.7908    0.7718       325
+
+         accuracy                         0.9250      2026
+        macro avg     0.8567    0.8707    0.8634      2026
+     weighted avg     0.9266    0.9250    0.9257      2026
+
+
+===== Random Forest =====
+                   precision    recall  f1-score   support
+
+Existing Customer     0.9713    0.9741    0.9727      1701
+Attrited Customer     0.8625    0.8492    0.8558       325
+
+         accuracy                         0.9541      2026
+        macro avg     0.9169    0.9117    0.9143      2026
+     weighted avg     0.9538    0.9541    0.9540      2026
