@@ -1,0 +1,32 @@
+,value
+Total_Trans_Ct,-4.078889924380597
+Total_Trans_Amt,2.5454726557817775
+Total_Relationship_Count,-0.7646130749153206
+Card_Category__Gold,0.744867197334783
+Gender__M,-0.7296777068628164
+Income_Category__$40K - $60K,-0.6566310994865512
+Total_Ct_Chng_Q4_Q1,-0.6562667720398837
+Income_Category__Unknown,-0.6140576831529763
+Income_Category__Less than $40K,-0.5757260402874671
+Total_Revolving_Bal,-0.5745810454305966
+Contacts_Count_12_mon,0.5630663587987325
+Months_Inactive_12_mon,0.5155306546901032
+Income_Category__$60K - $80K,-0.48963684349060616
+Income_Category__$80K - $120K,-0.3008878982572676
+Avg_Utilization_Ratio,-0.24789890034444614
+Education_Level__Doctorate,0.24448624071139313
+Marital_Status__Married,-0.23635236370538057
+Marital_Status__Single,0.23629973684382558
+Dependent_count,0.22232481597522624
+Marital_Status__Unknown,0.21278089669005348
+Credit_Limit,-0.2063031471617711
+Card_Category__Platinum,0.19764730287188148
+Total_Amt_Chng_Q4_Q1,-0.19382279475847103
+Education_Level__Post-Graduate,0.1864659957308681
+Card_Category__Silver,0.18643296115724894
+Months_on_book,-0.11286905724490913
+Customer_Age,0.08374962431731629
+Education_Level__Graduate,-0.0830036213404391
+Education_Level__Uneducated,0.057306919927140536
+Education_Level__Unknown,-0.025441360710907454
+Education_Level__High School,0.01476507698782149

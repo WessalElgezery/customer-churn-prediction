@@ -1,0 +1,27 @@
+{
+  "model": "Random Forest",
+  "strategy": "none",
+  "threshold": 0.3557936507936507,
+  "cv_oof_f1": 0.8793686583985982,
+  "input_columns": [
+    "Customer_Age",
+    "Dependent_count",
+    "Months_on_book",
+    "Total_Relationship_Count",
+    "Months_Inactive_12_mon",
+    "Contacts_Count_12_mon",
+    "Credit_Limit",
+    "Total_Revolving_Bal",
+    "Total_Amt_Chng_Q4_Q1",
+    "Total_Trans_Amt",
+    "Total_Trans_Ct",
+    "Total_Ct_Chng_Q4_Q1",
+    "Avg_Utilization_Ratio",
+    "Gender",
+    "Education_Level",
+    "Marital_Status",
+    "Income_Category",
+    "Card_Category"
+  ],
+  "note": "Input: raw DataFrame with these columns. predicted_churn = probability >= threshold."
+}

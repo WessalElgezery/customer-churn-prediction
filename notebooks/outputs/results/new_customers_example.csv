@@ -1,0 +1,6 @@
+Customer_Age,Dependent_count,Months_on_book,Total_Relationship_Count,Months_Inactive_12_mon,Contacts_Count_12_mon,Credit_Limit,Total_Revolving_Bal,Total_Amt_Chng_Q4_Q1,Total_Trans_Amt,Total_Trans_Ct,Total_Ct_Chng_Q4_Q1,Avg_Utilization_Ratio,Gender,Education_Level,Marital_Status,Income_Category,Card_Category
+65,0,56,4,2,2,3226.0,2073,1.035,3250,70,0.591,0.643,M,Uneducated,Single,Less than $40K,Blue
+41,3,30,2,1,1,11463.0,0,0.908,14511,105,0.721,0.0,F,Graduate,Single,Less than $40K,Silver
+31,0,21,5,2,2,1677.0,0,1.369,3059,50,0.613,0.0,F,College,Married,Less than $40K,Blue
+51,1,36,2,1,1,1438.3,468,0.747,4425,81,1.077,0.325,F,Unknown,Married,$40K - $60K,Blue
+51,3,41,6,2,3,1519.0,1148,0.767,4927,73,0.738,0.756,F,Graduate,Single,Less than $40K,Blue

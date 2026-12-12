@@ -1,0 +1,24 @@
+column,code,category,status,original_feature,readable_feature
+Gender,0,F,baseline (dropped),-,-
+Gender,1,M,kept as column,Gender_1,Gender__M
+Education_Level,0,College,baseline (dropped),-,-
+Education_Level,1,Doctorate,kept as column,Education_Level_1,Education_Level__Doctorate
+Education_Level,2,Graduate,kept as column,Education_Level_2,Education_Level__Graduate
+Education_Level,3,High School,kept as column,Education_Level_3,Education_Level__High School
+Education_Level,4,Post-Graduate,kept as column,Education_Level_4,Education_Level__Post-Graduate
+Education_Level,5,Uneducated,kept as column,Education_Level_5,Education_Level__Uneducated
+Education_Level,6,Unknown,kept as column,Education_Level_6,Education_Level__Unknown
+Marital_Status,0,Divorced,baseline (dropped),-,-
+Marital_Status,1,Married,kept as column,Marital_Status_1,Marital_Status__Married
+Marital_Status,2,Single,kept as column,Marital_Status_2,Marital_Status__Single
+Marital_Status,3,Unknown,kept as column,Marital_Status_3,Marital_Status__Unknown
+Income_Category,0,$120K +,baseline (dropped),-,-
+Income_Category,1,$40K - $60K,kept as column,Income_Category_1,Income_Category__$40K - $60K
+Income_Category,2,$60K - $80K,kept as column,Income_Category_2,Income_Category__$60K - $80K
+Income_Category,3,$80K - $120K,kept as column,Income_Category_3,Income_Category__$80K - $120K
+Income_Category,4,Less than $40K,kept as column,Income_Category_4,Income_Category__Less than $40K
+Income_Category,5,Unknown,kept as column,Income_Category_5,Income_Category__Unknown
+Card_Category,0,Blue,baseline (dropped),-,-
+Card_Category,1,Gold,kept as column,Card_Category_1,Card_Category__Gold
+Card_Category,2,Platinum,kept as column,Card_Category_2,Card_Category__Platinum
+Card_Category,3,Silver,kept as column,Card_Category_3,Card_Category__Silver
